@@ -41,3 +41,245 @@ blockquote.warning {
   border: 1px solid #d9dadb;
   border-radius: 4px;
 }
+
+// ---------------------------------------------------------------
+// Pagina larga, barra blu come il portale, indice "In questa pagina"
+// ---------------------------------------------------------------
+
+@font-face {
+  font-family: "Titillium Web";
+  src: url("../fonts/titillium-web-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Titillium Web";
+  src: url("../fonts/titillium-web-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Titillium Web";
+  src: url("../fonts/titillium-web-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+body {
+  font-family: "Titillium Web", "Segoe UI", Roboto, Arial, sans-serif;
+  color: #17324d;
+}
+
+.main-content {
+  line-height: 1.65;
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: #17324d;
+    font-weight: 600;
+    scroll-margin-top: 5rem;
+  }
+
+  h1 {
+    font-weight: 700;
+  }
+
+  h2 {
+    margin-top: 2.5rem;
+  }
+
+  th {
+    text-align: left;
+    background: #f0f5fb;
+  }
+
+  a:focus-visible {
+    outline: 3px solid #ff9900;
+    outline-offset: 2px;
+  }
+}
+
+// Barra in alto
+.site-header,
+.main-header,
+.side-bar + .main .main-header {
+  background-color: #0066cc;
+  border-bottom: 0;
+}
+
+.site-header .site-title,
+.site-header .site-title:hover {
+  color: #ffffff;
+  font-size: 1.15rem !important;
+  font-weight: 700;
+  line-height: 1.2;
+  background-image: none;
+}
+
+.site-header .site-button,
+.site-header .site-button:hover {
+  color: #ffffff;
+  background-image: none;
+}
+
+.search-input-wrap {
+  border-radius: 4px;
+}
+
+// Menu a sinistra
+.side-bar {
+  background-color: #f5f8fb;
+}
+
+.site-nav .nav-list .nav-list-item {
+  font-size: 0.95rem;
+}
+
+.site-header .site-button .icon {
+  color: #ffffff;
+}
+
+.site-nav .nav-list-expander,
+.site-nav .nav-list-expander:hover {
+  color: #0066cc;
+}
+
+.site-nav .nav-list .nav-list-item .nav-list-link.active {
+  color: #003d7a;
+  font-weight: 700;
+  background-image: none !important;
+  background-color: #dcebfa !important;
+  box-shadow: inset 4px 0 0 #0066cc;
+}
+
+// Indice a destra: lo crea lo script in _includes/head_custom.html
+.indice-pagina {
+  display: none;
+}
+
+@media (min-width: 50rem) {
+  .side-bar {
+    align-items: stretch;
+  }
+
+  .side-bar .site-header,
+  .side-bar .site-nav,
+  .side-bar .site-footer {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .side-bar + .main {
+    max-width: none;
+  }
+
+  .side-bar + .main .main-header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+  }
+
+  .main-header .search {
+    box-sizing: border-box;
+    flex: 1 1 auto;
+    max-width: 48rem;
+    padding: 0.6rem 2rem;
+  }
+
+  .main-header .search-input-wrap {
+    position: relative;
+    height: 2.55rem;
+  }
+
+  .main-header .search-results {
+    top: 3.5rem;
+    right: 2rem;
+    left: 2rem;
+    width: auto;
+  }
+
+  .main-content-wrap {
+    max-width: 80rem;
+  }
+}
+
+@media (min-width: 66.5rem) {
+  .side-bar {
+    width: 19rem;
+    min-width: 19rem;
+  }
+
+  .side-bar + .main {
+    margin-left: 19rem;
+  }
+
+  .main-header .search,
+  .main-content-wrap {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+
+  .main-header .search-results {
+    right: 3rem;
+    left: 3rem;
+  }
+}
+
+@media (min-width: 94rem) {
+  .main-content-wrap.con-indice {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    column-gap: 3rem;
+    align-items: start;
+    max-width: 100rem;
+  }
+
+  .main-content-wrap.con-indice > * {
+    grid-column: 1;
+    min-width: 0;
+  }
+
+  .main-content-wrap.con-indice > .indice-pagina {
+    display: block;
+    grid-column: 2;
+    grid-row: 1 / span 20;
+    position: sticky;
+    top: 5.5rem;
+    max-height: calc(100vh - 7rem);
+    overflow-y: auto;
+    padding-left: 1rem;
+    border-left: 2px solid #d6e4f2;
+    font-size: 0.9rem;
+    line-height: 1.35;
+  }
+
+  .indice-pagina p {
+    margin: 0 0 0.5rem;
+    font-weight: 700;
+  }
+
+  .indice-pagina ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .indice-pagina li {
+    margin: 0 0 0.5rem;
+  }
+
+  .indice-pagina a[aria-current] {
+    color: #003d7a;
+    font-weight: 700;
+  }
+}
+
+@media print {
+  .indice-pagina {
+    display: none !important;
+  }
+}

@@ -1,1 +1,43 @@
 <meta name="robots" content="noindex, nofollow">
+<script>
+  // Indice "In questa pagina": usa i titoli di secondo livello. Senza script il manuale si legge comunque.
+  document.addEventListener('DOMContentLoaded', function () {
+    var wrap = document.querySelector('.main-content-wrap');
+    var titoli = document.querySelectorAll('.main-content h2[id]');
+    if (!wrap || titoli.length < 3) { return; }
+    var nav = document.createElement('nav');
+    nav.className = 'indice-pagina';
+    nav.setAttribute('aria-label', 'In questa pagina');
+    var testo = document.createElement('p');
+    testo.textContent = 'In questa pagina';
+    var ul = document.createElement('ul');
+    var link = [];
+    titoli.forEach(function (h) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = '#' + encodeURIComponent(h.id);
+      a.textContent = h.textContent.trim();
+      li.appendChild(a);
+      ul.appendChild(li);
+      link.push(a);
+    });
+    nav.appendChild(testo);
+    nav.appendChild(ul);
+    wrap.appendChild(nav);
+    wrap.classList.add('con-indice');
+    function segna() {
+      var attivo = 0;
+      titoli.forEach(function (h, i) { if (h.getBoundingClientRect().top < 120) { attivo = i; } });
+      link.forEach(function (a, i) {
+        if (i === attivo) { a.setAttribute('aria-current', 'true'); } else { a.removeAttribute('aria-current'); }
+      });
+    }
+    var attesa = false;
+    window.addEventListener('scroll', function () {
+      if (attesa) { return; }
+      attesa = true;
+      requestAnimationFrame(function () { attesa = false; segna(); });
+    }, { passive: true });
+    segna();
+  });
+</script>
