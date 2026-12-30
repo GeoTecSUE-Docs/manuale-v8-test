@@ -27,7 +27,8 @@ Qui trovi i problemi segnalati più spesso all'assistenza negli ultimi tre anni,
 
 ---
 
-## Comunicazioni mancanti {#1-comunicazioni-mancanti-menu-scomparso}
+## Comunicazioni mancanti
+{: id="1-comunicazioni-mancanti-menu-scomparso"}
 
 ### Non trovo la comunicazione che devo inviare
 
@@ -44,7 +45,8 @@ Alcuni Enti nascondono le comunicazioni quando chiedono integrazioni. **Non hai 
 
 ---
 
-## Allegati {#2-caricamento-file-e-allegati}
+## Allegati
+{: id="2-caricamento-file-e-allegati"}
 
 ### Ho caricato il file, ma il portale dice che manca
 
@@ -133,7 +135,8 @@ Nella sezione sulla salute e sicurezza nei luoghi di lavoro hai indicato che l'i
 
 ---
 
-## Pagamenti PagoPA e IUV {#3-pagamenti-pagopa-e-iuv}
+## Pagamenti PagoPA e IUV
+{: id="3-pagamenti-pagopa-e-iuv"}
 
 ### Non riesco a creare lo IUV
 

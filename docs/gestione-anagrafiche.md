@@ -23,7 +23,8 @@ L'anagrafica è **personale**: la vedi solo tu. Se accedi con SPID o CIE, la rit
 
 ---
 
-## Aggiungere un soggetto {#1-anagrafica-richiedenti}
+## Aggiungere un soggetto
+{: id="1-anagrafica-richiedenti"}
 
 ### Mentre compili una pratica
 
