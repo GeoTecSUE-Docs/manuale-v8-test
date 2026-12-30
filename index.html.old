@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manuale GeoTecSUE</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/themes/vue.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <script>
+   window.$docsify = {
+    name: '',
+    homepage: 'README.md',
+    loadSidebar: false,
+    auto2top: true,
+    subMaxLevel: 3,
+    relativePath: true,  // Cambia a true
+    routerMode: 'hash'   // Aggiungi questa riga
+  };
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
+</body>
+</html>

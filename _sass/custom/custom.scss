@@ -1,0 +1,43 @@
+// Aspetto del manuale per GeoTecSUE v8: link blu come il portale, avvisi evidenziati, immagini con bordo.
+
+a,
+.site-nav a {
+  color: #0066cc;
+}
+
+blockquote.note,
+blockquote.warning {
+  margin: 1rem 0;
+  padding: 0.6rem 1rem;
+  border-left: 4px solid #0066cc;
+  border-radius: 4px;
+  background: #eef5fd;
+
+  p {
+    margin: 0;
+  }
+
+  &::before {
+    content: "Nota";
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #0059b3;
+  }
+}
+
+blockquote.warning {
+  border-color: #a66300;
+  background: #fff6e5;
+
+  &::before {
+    content: "Attenzione";
+    color: #8a5200;
+  }
+}
+
+.main-content img {
+  margin: 0.5rem 0;
+  border: 1px solid #d9dadb;
+  border-radius: 4px;
+}

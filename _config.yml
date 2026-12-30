@@ -1,0 +1,23 @@
+title: Manuale GeoTecSUE - PROVA
+description: Guida operativa per professionisti all'utilizzo del portale GeoTecSUE
+
+url: "https://geotecsue-docs.github.io"
+baseurl: "/manuale-v8-test"
+
+remote_theme: pmarsceill/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+
+# Just the Docs settings
+color_scheme: light
+search_enabled: true
+
+# Sidebar
+nav_sort: case_sensitive
+
+# Footer
+footer_content: '© GeoTecSUE · <a href="/manuale-v8-test/changelog/">Changelog</a>'
+   
+locale: it-IT
+timezone: Europe/Rome
