@@ -100,9 +100,9 @@ Per gli stati meno frequenti, vedi [Ciclo di vita dettagliato](appendici/ciclo-v
 
 ### Schema
 
-![Ciclo di vita di un'istanza GeoTecSUE](../assets/images/ciclo-vita-geotecsue-v2.svg)
+[![Ciclo di vita di un'istanza GeoTecSUE](../assets/images/ciclo-vita-geotecsue-v2.svg)](../assets/images/ciclo-vita-geotecsue-v2.svg)
 
-In azzurro gli stati gestiti dal professionista, in arancione quelli gestiti dall'Ente.
+Dal telefono, tocca lo schema per aprirlo e ingrandirlo.
 
 ---
 
